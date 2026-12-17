@@ -1,0 +1,24 @@
+test_blur3x3 (tests.test_algorithms.AlgorithmTests) ... ok
+test_brightness (tests.test_algorithms.AlgorithmTests) ... ok
+test_flip_horizontal (tests.test_algorithms.AlgorithmTests) ... ok
+test_grayscale (tests.test_algorithms.AlgorithmTests) ... ok
+test_invalid_native_arguments (tests.test_algorithms.AlgorithmTests) ... ok
+test_invert (tests.test_algorithms.AlgorithmTests) ... ok
+test_mosaic (tests.test_algorithms.AlgorithmTests) ... ok
+test_rotate90 (tests.test_algorithms.AlgorithmTests) ... ok
+test_threshold (tests.test_algorithms.AlgorithmTests) ... ok
+test_filter_preserves_column_remainders_and_alpha (tests.test_engine.EngineTests) ... ok
+test_formats_and_decode_errors (tests.test_engine.EngineTests) ... ok
+test_original_reuse_and_dimensions (tests.test_engine.EngineTests) ... ok
+test_rotation_strip_tail_and_orientation (tests.test_engine.EngineTests) ... ok
+test_validation (tests.test_engine.EngineTests) ... ok
+test_nonvolatile_registers (tests.test_native_safety.NativeSafetyTests) ... ok
+test_readonly_source_and_guard_pages (tests.test_native_safety.NativeSafetyTests) ... ok
+test_all_operations_and_exports (tests.test_ui.UiTests) ... ok
+test_initial_cancel_and_error_states (tests.test_ui.UiTests) ... ok
+test_slider_keyboard_drag_debounce (tests.test_ui.UiTests) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 8.871s
+
+OK

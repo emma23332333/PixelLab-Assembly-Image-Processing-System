@@ -1,0 +1,33 @@
+Microsoft (R) COFF/PE Dumper Version 14.43.34808.0
+Copyright (C) Microsoft Corporation.  All rights reserved.
+
+
+Dump of file build\pixellab.dll
+
+File Type: DLL
+
+  Section contains the following exports for pixellab.dll
+
+    00000000 characteristics
+    FFFFFFFF time date stamp
+        0.00 version
+           1 ordinal base
+           8 number of functions
+           8 number of names
+
+    ordinal hint RVA      name
+
+          1    0 00001429 pl_blur3x3
+          2    1 000010A9 pl_brightness
+          3    2 000011B0 pl_flip_horizontal
+          4    3 00001040 pl_grayscale
+          5    4 00001000 pl_invert
+          6    5 00001290 pl_mosaic
+          7    6 000011FD pl_rotate90
+          8    7 00001128 pl_threshold
+
+  Summary
+
+        1000 .pdata
+        1000 .rdata
+        1000 .text

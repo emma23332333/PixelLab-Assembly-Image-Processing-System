@@ -1,0 +1,33 @@
+{
+  "checks": [
+    "PNG 导入与原图显示",
+    "invert 按钮及像素",
+    "grayscale 按钮及像素",
+    "brightness 按钮及像素",
+    "threshold 按钮及像素",
+    "flip_horizontal 按钮及像素",
+    "rotate90 按钮及像素",
+    "mosaic 按钮及像素",
+    "blur3x3 按钮及像素",
+    "重复亮度参数从原图计算",
+    "阈值端点正确传入 DLL",
+    "马赛克超图像块大小",
+    "PNG/JPG/JPEG/BMP 全尺寸导出并重新导入，PNG 像素相等",
+    "解码失败保持当前状态",
+    "恢复原图并重置交互",
+    "3×3 模糊内部均值与边界"
+  ],
+  "timings": {
+    "invert": "耗时：0.377 ms",
+    "grayscale": "耗时：0.009 ms",
+    "brightness": "耗时：0.009 ms",
+    "threshold": "耗时：0.006 ms",
+    "flip_horizontal": "耗时：0.005 ms",
+    "rotate90": "耗时：0.004 ms",
+    "mosaic": "耗时：0.006 ms",
+    "blur3x3": "耗时：0.005 ms"
+  },
+  "passed": true,
+  "frozen": true,
+  "dll": "D:\\WpSystem\\S-1-5-21-849339383-2304089339-2553339896-1001\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{965c5385-612f-4456-a2c4-8b10564feeff}\\Temp\\PixelLab-release-f8ea6a1f7a1d4551b06d58f9bd06d8e3\\_internal\\pixellab.dll"
+}

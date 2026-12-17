@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-16",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "python": "3.9.13 (tags/v3.9.13:6de2ca5, May 17 2022, 16:36:42) [MSC v.1929 64 bit (AMD64)]",
+  "tests_run": 19,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "passed": true,
+  "elapsed_seconds": 9.126,
+  "algorithm_cases": 1320,
+  "algorithm_case_basis": "20 sizes × 3 patterns × sum(1,1,7,6,1,1,4,1)",
+  "dll_sha256": "55a59b3ae31d6e65cc7d0cda413065142b2b452aa0a14fbc632d9846e180c15b"
+}

@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "pages": 9,
+  "body_chinese_characters": 4037,
+  "body": "宋体小四（12 磅），固定行距 26 磅，首行两字符",
+  "title": "宋体小二居中",
+  "headings": "一级黑体四号加粗顶格，二级楷体四号加粗缩进两字符",
+  "references": "宋体/Times New Roman 五号，16 磅，前后 0",
+  "tables_recalculated_from_raw_samples": true,
+  "screenshot_matches": true,
+  "docx_sha256": "2fb86c45268290f65264c38cec09faf8fea53b7b4abdafc79cdc77461aef44d6"
+}

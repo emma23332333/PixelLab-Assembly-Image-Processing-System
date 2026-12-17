@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "exit_code": 0,
+  "checks": 16,
+  "source_dll_sha256": "55A59B3AE31D6E65CC7D0CDA413065142B2B452AA0A14FBC632D9846E180C15B",
+  "bundle_dll_sha256": "55A59B3AE31D6E65CC7D0CDA413065142B2B452AA0A14FBC632D9846E180C15B",
+  "exe_sha256": "AF5FB4010B71513E2122B357562552DF5D576188E32FC577D0DE73B8B3885951",
+  "isolated_path": "C:\\Users\\emma\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{965c5385-612f-4456-a2c4-8b10564feeff}\\Temp\\PixelLab-release-f8ea6a1f7a1d4551b06d58f9bd06d8e3",
+  "environment": "System-only PATH; PYTHONPATH/PYTHONHOME/QT_PLUGIN_PATH/QT_QPA_PLATFORM_PLUGIN_PATH cleared",
+  "separate_clean_windows_machine": "not tested"
+}
