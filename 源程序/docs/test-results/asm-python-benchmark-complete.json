@@ -1,0 +1,687 @@
+{
+  "title": "PixelLab MASM vs pure-Python pixel loop benchmark",
+  "environment": {
+    "os": "Windows-10-10.0.26300-SP0",
+    "python": "3.9.13",
+    "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "repeats": 3,
+    "warmups_per_method": 1,
+    "timing_scope": "core processing only; excludes input generation, buffer allocation, decoding, and UI",
+    "input": "deterministic synthetic RGBA8 buffer; same bytes for both implementations",
+    "python_method": "direct Python byte-index loops; no NumPy/Pillow acceleration"
+  },
+  "results": [
+    {
+      "width": 640,
+      "height": 480,
+      "pixels": 307200,
+      "operation": "invert",
+      "parameter": 0,
+      "dll_median_ms": 0.278,
+      "python_median_ms": 251.1441,
+      "python_over_dll_speedup": 903.4,
+      "dll_samples_ns": [
+        361100,
+        278000,
+        274200
+      ],
+      "python_samples_ns": [
+        251144100,
+        261281800,
+        248556400
+      ],
+      "outputs_identical": true
+    },
+    {
+      "width": 640,
+      "height": 480,
+      "pixels": 307200,
+      "operation": "grayscale",
+      "parameter": 0,
+      "dll_median_ms": 1.0808,
+      "python_median_ms": 352.7511,
+      "python_over_dll_speedup": 326.38,
+      "dll_samples_ns": [
+        1286900,
+        925200,
+        1080800
+      ],
+      "python_samples_ns": [
+        356143200,
+        343635900,
+        352751100
+      ],
+      "outputs_identical": true
+    },
+    {
+      "width": 640,
+      "height": 480,
+      "pixels": 307200,
+      "operation": "brightness",
+      "parameter": 32,
+      "dll_median_ms": 7.0359,
+      "python_median_ms": 777.4006,
+      "python_over_dll_speedup": 110.49,
+      "dll_samples_ns": [
+        7035900,
+        7233400,
+        5853800
+      ],
+      "python_samples_ns": [
+        806150400,
+        777400600,
+        740500900
+      ],
+      "outputs_identical": true
+    },
+    {
+      "width": 640,
+      "height": 480,
+      "pixels": 307200,
+      "operation": "threshold",
+      "parameter": 128,
+      "dll_median_ms": 4.6698,
+      "python_median_ms": 404.8969,
+      "python_over_dll_speedup": 86.71,
+      "dll_samples_ns": [
+        4118900,
+        4669800,
+        6287800
+      ],
+      "python_samples_ns": [
+        410216400,
+        404896900,
+        386383800
+      ],
+      "outputs_identical": true
+    },
+    {
+      "width": 640,
+      "height": 480,
+      "pixels": 307200,
+      "operation": "flip_horizontal",
+      "parameter": 0,
+      "dll_median_ms": 0.3709,
+      "python_median_ms": 323.5607,
+      "python_over_dll_speedup": 872.37,
+      "dll_samples_ns": [
+        472000,
+        370900,
+        293400
+      ],
+      "python_samples_ns": [
+        321448600,
+        323560700,
+        348263200
+      ],
+      "outputs_identical": true
+    },
+    {
+      "width": 640,
+      "height": 480,
+      "pixels": 307200,
+      "operation": "rotate90",
+      "parameter": 0,
+      "dll_median_ms": 0.5282,
+      "python_median_ms": 368.8276,
+      "python_over_dll_speedup": 698.27,
+      "dll_samples_ns": [
+        437800,
+        608100,
+        528200
+      ],
+      "python_samples_ns": [
+        346981400,
+        369741300,
+        368827600
+      ],
+      "outputs_identical": true
+    },
+    {
+      "width": 640,
+      "height": 480,
+      "pixels": 307200,
+      "operation": "mosaic",
+      "parameter": 8,
+      "dll_median_ms": 3.0474,
+      "python_median_ms": 497.1149,
+      "python_over_dll_speedup": 163.13,
+      "dll_samples_ns": [
+        1698300,
+        3047400,
+        3048500
+      ],
+      "python_samples_ns": [
+        497114900,
+        552634100,
+        493837700
+      ],
+      "outputs_identical": true
+    },
+    {
+      "width": 640,
+      "height": 480,
+      "pixels": 307200,
+      "operation": "blur3x3",
+      "parameter": 0,
+      "dll_median_ms": 5.1858,
+      "python_median_ms": 2832.8099,
+      "python_over_dll_speedup": 546.26,
+      "dll_samples_ns": [
+        5238200,
+        5185800,
+        5165500
+      ],
+      "python_samples_ns": [
+        2832809900,
+        2825003200,
+        2836795100
+      ],
+      "outputs_identical": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "pixels": 921600,
+      "operation": "invert",
+      "parameter": 0,
+      "dll_median_ms": 0.7582,
+      "python_median_ms": 887.8437,
+      "python_over_dll_speedup": 1170.99,
+      "dll_samples_ns": [
+        741800,
+        758200,
+        816100
+      ],
+      "python_samples_ns": [
+        886171300,
+        887843700,
+        894656300
+      ],
+      "outputs_identical": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "pixels": 921600,
+      "operation": "grayscale",
+      "parameter": 0,
+      "dll_median_ms": 3.0851,
+      "python_median_ms": 1225.9824,
+      "python_over_dll_speedup": 397.39,
+      "dll_samples_ns": [
+        3143600,
+        3085100,
+        2177400
+      ],
+      "python_samples_ns": [
+        1225982400,
+        1188219400,
+        1230379700
+      ],
+      "outputs_identical": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "pixels": 921600,
+      "operation": "brightness",
+      "parameter": 32,
+      "dll_median_ms": 20.9337,
+      "python_median_ms": 2864.0615,
+      "python_over_dll_speedup": 136.82,
+      "dll_samples_ns": [
+        20889800,
+        22685400,
+        20933700
+      ],
+      "python_samples_ns": [
+        2706304500,
+        2903260200,
+        2864061500
+      ],
+      "outputs_identical": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "pixels": 921600,
+      "operation": "threshold",
+      "parameter": 128,
+      "dll_median_ms": 14.6493,
+      "python_median_ms": 1356.9787,
+      "python_over_dll_speedup": 92.63,
+      "dll_samples_ns": [
+        18699500,
+        14649300,
+        13918600
+      ],
+      "python_samples_ns": [
+        1410742300,
+        1356978700,
+        1223452400
+      ],
+      "outputs_identical": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "pixels": 921600,
+      "operation": "flip_horizontal",
+      "parameter": 0,
+      "dll_median_ms": 0.5536,
+      "python_median_ms": 327.7921,
+      "python_over_dll_speedup": 592.11,
+      "dll_samples_ns": [
+        644900,
+        553600,
+        475800
+      ],
+      "python_samples_ns": [
+        333563800,
+        327792100,
+        326862400
+      ],
+      "outputs_identical": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "pixels": 921600,
+      "operation": "rotate90",
+      "parameter": 0,
+      "dll_median_ms": 0.7237,
+      "python_median_ms": 401.1427,
+      "python_over_dll_speedup": 554.29,
+      "dll_samples_ns": [
+        723700,
+        747200,
+        557000
+      ],
+      "python_samples_ns": [
+        401142700,
+        396411900,
+        417562300
+      ],
+      "outputs_identical": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "pixels": 921600,
+      "operation": "mosaic",
+      "parameter": 8,
+      "dll_median_ms": 8.4255,
+      "python_median_ms": 1727.3688,
+      "python_over_dll_speedup": 205.02,
+      "dll_samples_ns": [
+        2497400,
+        8598500,
+        8425500
+      ],
+      "python_samples_ns": [
+        1121344500,
+        1793538800,
+        1727368800
+      ],
+      "outputs_identical": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "pixels": 921600,
+      "operation": "blur3x3",
+      "parameter": 0,
+      "dll_median_ms": 15.4668,
+      "python_median_ms": 9206.7023,
+      "python_over_dll_speedup": 595.26,
+      "dll_samples_ns": [
+        12830400,
+        15466800,
+        16131200
+      ],
+      "python_samples_ns": [
+        9038245500,
+        9206702300,
+        9415772000
+      ],
+      "outputs_identical": true
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "pixels": 2073600,
+      "operation": "invert",
+      "parameter": 0,
+      "dll_median_ms": 1.6686,
+      "python_median_ms": 1975.2793,
+      "python_over_dll_speedup": 1183.79,
+      "dll_samples_ns": [
+        2242000,
+        1528200,
+        1668600
+      ],
+      "python_samples_ns": [
+        1979990000,
+        1975279300,
+        1811901800
+      ],
+      "outputs_identical": true
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "pixels": 2073600,
+      "operation": "grayscale",
+      "parameter": 0,
+      "dll_median_ms": 7.404,
+      "python_median_ms": 2582.8292,
+      "python_over_dll_speedup": 348.84,
+      "dll_samples_ns": [
+        7132300,
+        7404000,
+        8595200
+      ],
+      "python_samples_ns": [
+        2698136600,
+        2582829200,
+        2301015800
+      ],
+      "outputs_identical": true
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "pixels": 2073600,
+      "operation": "brightness",
+      "parameter": 32,
+      "dll_median_ms": 52.2345,
+      "python_median_ms": 6242.5628,
+      "python_over_dll_speedup": 119.51,
+      "dll_samples_ns": [
+        52234500,
+        48271800,
+        57657200
+      ],
+      "python_samples_ns": [
+        6274755700,
+        5928526400,
+        6242562800
+      ],
+      "outputs_identical": true
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "pixels": 2073600,
+      "operation": "threshold",
+      "parameter": 128,
+      "dll_median_ms": 36.4137,
+      "python_median_ms": 2794.5792,
+      "python_over_dll_speedup": 76.75,
+      "dll_samples_ns": [
+        39911700,
+        36413700,
+        34727100
+      ],
+      "python_samples_ns": [
+        2707205100,
+        2968621400,
+        2794579200
+      ],
+      "outputs_identical": true
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "pixels": 2073600,
+      "operation": "flip_horizontal",
+      "parameter": 0,
+      "dll_median_ms": 2.9208,
+      "python_median_ms": 2538.153,
+      "python_over_dll_speedup": 868.99,
+      "dll_samples_ns": [
+        3281200,
+        2920800,
+        2380500
+      ],
+      "python_samples_ns": [
+        2485677400,
+        2538153000,
+        2633963200
+      ],
+      "outputs_identical": true
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "pixels": 2073600,
+      "operation": "rotate90",
+      "parameter": 0,
+      "dll_median_ms": 3.7969,
+      "python_median_ms": 2838.5857,
+      "python_over_dll_speedup": 747.61,
+      "dll_samples_ns": [
+        3948100,
+        3144800,
+        3796900
+      ],
+      "python_samples_ns": [
+        2870962300,
+        2838585700,
+        2820816800
+      ],
+      "outputs_identical": true
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "pixels": 2073600,
+      "operation": "mosaic",
+      "parameter": 8,
+      "dll_median_ms": 15.6702,
+      "python_median_ms": 3461.0956,
+      "python_over_dll_speedup": 220.87,
+      "dll_samples_ns": [
+        18663700,
+        15670200,
+        13877700
+      ],
+      "python_samples_ns": [
+        3598610100,
+        3399166700,
+        3461095600
+      ],
+      "outputs_identical": true
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "pixels": 2073600,
+      "operation": "blur3x3",
+      "parameter": 0,
+      "dll_median_ms": 34.9427,
+      "python_median_ms": 17831.6512,
+      "python_over_dll_speedup": 510.31,
+      "dll_samples_ns": [
+        34942700,
+        35374400,
+        31625900
+      ],
+      "python_samples_ns": [
+        17862768800,
+        17805663500,
+        17831651200
+      ],
+      "outputs_identical": true
+    },
+    {
+      "width": 3840,
+      "height": 2160,
+      "pixels": 8294400,
+      "operation": "invert",
+      "parameter": 0,
+      "dll_median_ms": 10.4361,
+      "python_median_ms": 7308.3435,
+      "python_over_dll_speedup": 700.29,
+      "dll_samples_ns": [
+        10436100,
+        13500200,
+        9442200
+      ],
+      "python_samples_ns": [
+        7774434100,
+        7036187200,
+        7308343500
+      ],
+      "outputs_identical": true
+    },
+    {
+      "width": 3840,
+      "height": 2160,
+      "pixels": 8294400,
+      "operation": "grayscale",
+      "parameter": 0,
+      "dll_median_ms": 26.184,
+      "python_median_ms": 10270.8121,
+      "python_over_dll_speedup": 392.26,
+      "dll_samples_ns": [
+        26184000,
+        27903200,
+        24278100
+      ],
+      "python_samples_ns": [
+        10662298600,
+        9837894800,
+        10270812100
+      ],
+      "outputs_identical": true
+    },
+    {
+      "width": 3840,
+      "height": 2160,
+      "pixels": 8294400,
+      "operation": "brightness",
+      "parameter": 32,
+      "dll_median_ms": 177.2319,
+      "python_median_ms": 22957.9044,
+      "python_over_dll_speedup": 129.54,
+      "dll_samples_ns": [
+        172694000,
+        181060700,
+        177231900
+      ],
+      "python_samples_ns": [
+        22957904400,
+        22820469900,
+        24713350100
+      ],
+      "outputs_identical": true
+    },
+    {
+      "width": 3840,
+      "height": 2160,
+      "pixels": 8294400,
+      "operation": "threshold",
+      "parameter": 128,
+      "dll_median_ms": 143.0211,
+      "python_median_ms": 10936.7878,
+      "python_over_dll_speedup": 76.47,
+      "dll_samples_ns": [
+        140886900,
+        149510800,
+        143021100
+      ],
+      "python_samples_ns": [
+        10516961300,
+        11040513700,
+        10936787800
+      ],
+      "outputs_identical": true
+    },
+    {
+      "width": 3840,
+      "height": 2160,
+      "pixels": 8294400,
+      "operation": "flip_horizontal",
+      "parameter": 0,
+      "dll_median_ms": 9.401,
+      "python_median_ms": 10152.6461,
+      "python_over_dll_speedup": 1079.95,
+      "dll_samples_ns": [
+        11187000,
+        8801000,
+        9401000
+      ],
+      "python_samples_ns": [
+        9944814000,
+        10253708500,
+        10152646100
+      ],
+      "outputs_identical": true
+    },
+    {
+      "width": 3840,
+      "height": 2160,
+      "pixels": 8294400,
+      "operation": "rotate90",
+      "parameter": 0,
+      "dll_median_ms": 32.1374,
+      "python_median_ms": 11530.6489,
+      "python_over_dll_speedup": 358.79,
+      "dll_samples_ns": [
+        32137400,
+        33626500,
+        29805500
+      ],
+      "python_samples_ns": [
+        10736852900,
+        11530648900,
+        11673742300
+      ],
+      "outputs_identical": true
+    },
+    {
+      "width": 3840,
+      "height": 2160,
+      "pixels": 8294400,
+      "operation": "mosaic",
+      "parameter": 8,
+      "dll_median_ms": 74.7304,
+      "python_median_ms": 14123.7663,
+      "python_over_dll_speedup": 189.0,
+      "dll_samples_ns": [
+        69449200,
+        75418500,
+        74730400
+      ],
+      "python_samples_ns": [
+        14123766300,
+        14105024800,
+        14363017100
+      ],
+      "outputs_identical": true
+    },
+    {
+      "width": 3840,
+      "height": 2160,
+      "pixels": 8294400,
+      "operation": "blur3x3",
+      "parameter": 0,
+      "dll_median_ms": 132.8396,
+      "python_median_ms": 73749.8952,
+      "python_over_dll_speedup": 555.18,
+      "dll_samples_ns": [
+        126047200,
+        135798600,
+        132839600
+      ],
+      "python_samples_ns": [
+        73749895200,
+        74858015400,
+        71188615600
+      ],
+      "outputs_identical": true
+    }
+  ]
+}
